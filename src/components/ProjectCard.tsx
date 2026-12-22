@@ -57,20 +57,26 @@ export default function ProjectCard({ project }: { project: Project }) {
           <div className="flex items-center gap-3">
             <a
               href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               data-cursor-hover
-              aria-label="View source on GitHub"
+              aria-label={`View ${project.title} source on GitHub`}
               className="text-mist-dim transition-colors hover:text-blue"
             >
               <GithubIcon size={17} />
             </a>
-            <a
-              href={project.liveUrl}
-              data-cursor-hover
-              aria-label="View live demo"
-              className="text-mist-dim transition-colors hover:text-blue"
-            >
-              <ExternalLink size={17} />
-            </a>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-hover
+                aria-label={`View ${project.title} live demo`}
+                className="text-mist-dim transition-colors hover:text-blue"
+              >
+                <ExternalLink size={17} />
+              </a>
+            )}
           </div>
         </div>
 
