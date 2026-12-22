@@ -46,7 +46,7 @@ export default function CustomCursor() {
   if (!active) return null;
 
   return (
-    <div className="pointer-events-none fixed inset-0 z-[999]" aria-hidden="true">
+    <div className="custom-cursor-layer pointer-events-none fixed inset-0 z-[999]" aria-hidden="true">
       <motion.div
         className="absolute rounded-full bg-gradient-to-br from-blue to-violet"
         style={{ x: glowX, y: glowY, translateX: "-50%", translateY: "-50%", filter: "blur(18px)" }}

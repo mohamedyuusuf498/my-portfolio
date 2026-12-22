@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import MagneticButton from "@/components/MagneticButton";
+import CodeLens from "@/components/CodeLens";
 import { usePrefersReducedMotion } from "@/lib/hooks";
 import { useSmoothScroll } from "@/lib/smooth-scroll";
 
@@ -155,15 +156,21 @@ export default function Hero({ isReady }: { isReady: boolean }) {
             transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           >
             <div className="animate-float">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border border-white/10">
-                <img
-                  src="/images/hero.jpg"
-                  alt="Mohamed Yusuf Abdi"
-                  className="h-full w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />
-                <div className="absolute inset-0 bg-gradient-to-br from-blue/15 via-transparent to-violet/20 mix-blend-overlay" />
-              </div>
+              <CodeLens
+                src="/images/hero.jpg"
+                maskSrc="/images/hero-mask.png"
+                rippleClassName="rounded-[2.5rem]"
+              >
+                <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border border-white/10">
+                  <img
+                    src="/images/hero.jpg"
+                    alt="Mohamed Yusuf Abdi"
+                    className="h-full w-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue/15 via-transparent to-violet/20 mix-blend-overlay" />
+                </div>
+              </CodeLens>
             </div>
           </motion.div>
         </div>
