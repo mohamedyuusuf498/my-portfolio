@@ -3,6 +3,7 @@ import { MotionConfig } from "framer-motion";
 import Preloader from "./components/Preloader";
 import CustomCursor from "./components/CustomCursor";
 import NoiseOverlay from "./components/NoiseOverlay";
+import Landscape from "./components/Landscape";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Hero from "./components/sections/Hero";
@@ -21,9 +22,10 @@ export default function App() {
       <SmoothScrollProvider>
         <Preloader onReveal={() => setIsReady(true)} />
         <CustomCursor />
+        <Landscape />
         <NoiseOverlay />
         <Navbar />
-        <main>
+        <main className="relative z-10">
           <Hero isReady={isReady} />
           <About />
           <Goals />
@@ -31,7 +33,9 @@ export default function App() {
           <Projects />
           <Contact />
         </main>
-        <Footer />
+        <div className="relative z-10">
+          <Footer />
+        </div>
       </SmoothScrollProvider>
     </MotionConfig>
   );
