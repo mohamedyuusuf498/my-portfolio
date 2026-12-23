@@ -26,7 +26,16 @@ export default function Projects() {
           className="grid gap-6 md:grid-cols-2"
         >
           {PROJECTS.map((project, i) => (
-            <motion.div key={i} variants={staggerItem}>
+            <motion.div
+              key={i}
+              variants={staggerItem}
+              // An odd card out sits centred under the others instead of alone on the left.
+              className={
+                PROJECTS.length % 2 === 1 && i === PROJECTS.length - 1
+                  ? "md:col-span-2 md:mx-auto md:w-[calc(50%-0.75rem)]"
+                  : undefined
+              }
+            >
               <ProjectCard project={project} />
             </motion.div>
           ))}

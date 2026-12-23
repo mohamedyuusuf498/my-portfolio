@@ -52,19 +52,40 @@ export default function ProjectCard({ project }: { project: Project }) {
       />
 
       <div className="relative flex h-full flex-col gap-5" style={{ transform: "translateZ(40px)" }}>
+        {project.image && (
+          <div className="overflow-hidden rounded-2xl border border-white/10 bg-ink-raised">
+            <div className="flex items-center gap-1.5 border-b border-white/10 px-3 py-2">
+              <span className="h-2 w-2 rounded-full bg-white/15" />
+              <span className="h-2 w-2 rounded-full bg-white/15" />
+              <span className="h-2 w-2 rounded-full bg-white/15" />
+            </div>
+            <div className="aspect-[12/5] overflow-hidden">
+              <img
+                src={project.image}
+                alt={`Screenshot of ${project.title}`}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+              />
+            </div>
+          </div>
+        )}
+
         <div className="flex items-center justify-between">
           <span className="font-mono text-xs text-mist-faint">Featured Project</span>
           <div className="flex items-center gap-3">
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor-hover
-              aria-label={`View ${project.title} source on GitHub`}
-              className="text-mist-dim transition-colors hover:text-blue"
-            >
-              <GithubIcon size={17} />
-            </a>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-hover
+                aria-label={`View ${project.title} source on GitHub`}
+                className="text-mist-dim transition-colors hover:text-blue"
+              >
+                <GithubIcon size={17} />
+              </a>
+            )}
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
