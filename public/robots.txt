@@ -1,0 +1,13 @@
+# Search engines: everything is public
+User-agent: *
+Allow: /
+
+# ChatGPT Search: allowed, so the site can appear in search answers
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI model training: opted out. This does not affect ChatGPT Search.
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://my-portfolio-chi-three-93.vercel.app/sitemap.xml

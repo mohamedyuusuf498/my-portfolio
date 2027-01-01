@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://my-portfolio-chi-three-93.vercel.app/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://my-portfolio-chi-three-93.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://my-portfolio-chi-three-93.vercel.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://my-portfolio-chi-three-93.vercel.app/" />
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/mohamed-yusuf-abdi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/projects/promotex.webp</image:loc></image:image>
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/projects/campuscare-ai.webp</image:loc></image:image>
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/projects/ugs-tournament.webp</image:loc></image:image>
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/projects/hamdis-travel.webp</image:loc></image:image>
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/projects/tokyo-rail-pathfinder.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://my-portfolio-chi-three-93.vercel.app/ar/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://my-portfolio-chi-three-93.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://my-portfolio-chi-three-93.vercel.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://my-portfolio-chi-three-93.vercel.app/" />
+    <image:image><image:loc>https://my-portfolio-chi-three-93.vercel.app/images/mohamed-yusuf-abdi.jpg</image:loc></image:image>
+  </url>
+</urlset>

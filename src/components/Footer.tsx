@@ -6,6 +6,9 @@ export default function Footer() {
           © {new Date().getFullYear()} Mohamed Yusuf Abdi. Built with React, GSAP &amp; Framer Motion.
         </span>
         <span className="font-mono text-xs text-mist-faint">
+          <a href="/ar/" hrefLang="ar" lang="ar" className="block transition-colors hover:text-mist sm:mr-4 sm:inline">
+            محمد يوسف عبدي
+          </a>
           <span className="text-blue">$</span> designed_in_malaysia --dark-mode
         </span>
       </div>

@@ -56,7 +56,7 @@ export default function Navbar() {
           MYA<span className="text-blue">.</span>
         </a>
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.id}
@@ -92,6 +92,7 @@ export default function Navbar() {
           onClick={() => setMenuOpen((v) => !v)}
           className="text-mist md:hidden"
           aria-label="Toggle menu"
+          aria-expanded={menuOpen}
           data-cursor-hover
         >
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
@@ -101,6 +102,7 @@ export default function Navbar() {
       <AnimatePresence>
         {menuOpen && (
           <motion.nav
+            aria-label="Main"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}

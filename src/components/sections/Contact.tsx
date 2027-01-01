@@ -77,15 +77,17 @@ export default function Contact() {
         </Reveal>
 
         <Reveal delay={0.3} className="mt-10 flex items-center justify-center gap-4">
-          {/* TODO: replace href="#" with real GitHub and LinkedIn profile URLs */}
           <a
-            href="#"
+            href="https://github.com/mohamedyuusuf498"
+            target="_blank"
+            rel="me noopener noreferrer"
             data-cursor-hover
             aria-label="GitHub"
             className="glow-ring flex h-12 w-12 items-center justify-center rounded-full text-mist-dim transition-colors hover:text-mist"
           >
             <GithubIcon size={19} />
           </a>
+          {/* TODO: replace href="#" with the real LinkedIn profile URL, and add it to sameAs in index.html */}
           <a
             href="#"
             data-cursor-hover

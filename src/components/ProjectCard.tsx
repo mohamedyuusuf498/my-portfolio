@@ -36,7 +36,7 @@ export default function ProjectCard({ project }: { project: Project }) {
   };
 
   return (
-    <motion.div
+    <motion.article
       ref={ref}
       onMouseMove={handleMove}
       onMouseLeave={handleLeave}
@@ -115,6 +115,6 @@ export default function ProjectCard({ project }: { project: Project }) {
           ))}
         </div>
       </div>
-    </motion.div>
+    </motion.article>
   );
 }

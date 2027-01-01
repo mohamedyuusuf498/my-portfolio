@@ -77,7 +77,7 @@ export default function About() {
           <p ref={wordsRef} className="text-balance text-xl leading-relaxed text-mist-dim sm:text-2xl">
             {words.map((word, i) => (
               <span key={i} className="word mr-[0.28em] inline-block">
-                {word}
+                {word}{" "}
               </span>
             ))}
           </p>

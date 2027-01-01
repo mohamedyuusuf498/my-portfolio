@@ -13,7 +13,10 @@ function SplitHeadline({ text, start }: { text: string; start: boolean }) {
   let globalIndex = 0;
 
   return (
-    <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight text-mist sm:text-6xl lg:text-7xl">
+    <h1
+      aria-label={text}
+      className="font-display text-5xl font-bold leading-[1.05] tracking-tight text-mist sm:text-6xl lg:text-7xl"
+    >
       {words.map((word, wi) => (
         <span key={wi} className="mr-[0.28em] inline-block last:mr-0">
           {word.split("").map((char, ci) => {
@@ -34,6 +37,7 @@ function SplitHeadline({ text, start }: { text: string; start: boolean }) {
               </motion.span>
             );
           })}
+          {/* Invisible at the end of an inline-block, but keeps the words apart for crawlers. */}{" "}
         </span>
       ))}
     </h1>
@@ -157,14 +161,17 @@ export default function Hero({ isReady }: { isReady: boolean }) {
           >
             <div className="animate-float">
               <CodeLens
-                src="/images/hero.jpg"
+                src="/images/mohamed-yusuf-abdi.jpg"
                 maskSrc="/images/hero-mask.png"
                 rippleClassName="rounded-[2.5rem]"
               >
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border border-white/10">
                   <img
-                    src="/images/hero.jpg"
-                    alt="Mohamed Yusuf Abdi"
+                    src="/images/mohamed-yusuf-abdi.jpg"
+                    alt="Portrait of Mohamed Yusuf Abdi (محمد يوسف عبدي), Software Engineering student at UTHM, in round glasses and a black turtleneck"
+                    width={1086}
+                    height={1448}
+                    fetchPriority="high"
                     className="h-full w-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />

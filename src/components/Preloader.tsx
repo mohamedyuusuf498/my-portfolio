@@ -50,6 +50,7 @@ export default function Preloader({ onReveal }: { onReveal: () => void }) {
 
   return (
     <motion.div
+      data-preloader
       className="fixed inset-0 z-[1000] flex flex-col items-center justify-center gap-8 bg-ink"
       animate={{ clipPath: exiting ? "inset(0 0 100% 0)" : "inset(0 0 0% 0)" }}
       transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
